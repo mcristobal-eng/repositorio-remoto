@@ -1,0 +1,76 @@
+/* Estilos laptop 1200px */
+body {
+  background-color: rgb(243, 242, 242);
+  margin: 0px;
+}
+.Barra_Top {
+  background-color: rgb(211, 211, 211);
+  height: 100px;
+  display: flex;
+  flex-wrap: wrap;
+  flex-direction: row;
+  justify-content: space-around;
+  align-items: center;
+  padding: 10px;
+}
+
+.logo {
+  text-align: center;
+}
+.foto_banner{
+    display: flex;
+    background-position: center;
+    
+}
+
+.foto_copa{
+    display: flex;
+    padding: 20px;
+    justify-content: center;
+    align-items: center;
+    
+}
+.foto_cafe{
+    display: flex;
+    padding: 20px;
+    justify-content: center;
+    align-items: center;
+   
+}
+.foto_resto{
+    display: flex;
+    padding: 20px;
+    justify-content: center;
+    align-items: center;
+}
+.cajaBarraNav ul {
+  padding: 0px;
+  width: 300px;
+  display: flex;
+  flex-wrap: wrap;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+}
+
+a{
+    text-decoration: none;
+}
+
+
+
+
+
+
+/* Estilos tablet 768px */
+
+
+
+
+
+
+
+
+
+/* Estilos Telefono 420px */
+
