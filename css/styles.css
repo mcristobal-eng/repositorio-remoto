@@ -1,50 +1,53 @@
-
-*{
+* {
     box-sizing: border-box;
 }
 
 
-ol, ul{
+ol,
+ul {
     padding: 0;
 }
+
 li {
-    list-style-type:none;
+    list-style-type: none;
 }
+
 a {
     text-decoration: none;
     color: #000;
 }
 
 /* Estilos página  PC */
-body{
+body {
     background-image: url('../img/bg-body.png');
-
+    justify-content: center;
     padding: 0 8vw;
 }
 
-header{
+header {
     display: flex;
     flex-wrap: wrap;
     flex-direction: column;
     align-items: center;
 }
 
-.access{
+.access {
     align-self: flex-end;
     display: flex;
     flex-direction: row;
 }
-.access li{
+
+.access li {
     margin-right: 20px;
 }
 
-.logo{
+.logo {
     border-radius: 90%;
     border: 1px solid #ccc;
     margin-bottom: 20px;
 }
 
-.main-nav{
+.main-nav {
     display: flex;
     flex-direction: row;
     flex-wrap: wrap;
@@ -60,18 +63,18 @@ header{
 }
 
 
-.banner{
+.banner {
 
     width: 100%;
 }
 
-.banner img{
-width: 100%;
-display: block;
+.banner img {
+    width: 100%;
+    display: block;
 }
 
 
-.cajaProductos{
+.cajaProductos {
     display: flex;
     width: 100%;
     flex-direction: row;
@@ -83,18 +86,18 @@ display: block;
 }
 
 
-.product{
+.product {
 
     margin-left: 2vw;
     margin-right: 2vw;
 }
 
 
-.cajaProductos img{
+.cajaProductos img {
     width: 100%;
 }
 
-.cajaProductos a{
+.cajaProductos a {
     background-color: #444;
     padding: 4px 8px;
     text-align: center;
@@ -110,16 +113,16 @@ display: block;
 }
 
 
-footer{
-display: flex;
-justify-content: center;
- align-items: center;
+footer {
+    display: flex;
+    justify-content: center;
+    align-items: center;
 
 
 }
 
 
-.menu{
+.menu {
 
     margin-top: 10vh;
     display: flex;
@@ -133,7 +136,275 @@ justify-content: center;
     background-color: red;
 }
 
-.menu a{
+.menu a {
     color: white;
     padding: 0 15px;
+}
+
+
+
+/* css de log in*/
+
+
+
+
+
+.hola {
+    display: flex;
+    justify-content: center;
+    padding-top: 30px;
+    padding-bottom: 20px;
+
+
+
+
+
+}
+
+
+
+
+.sectiongay {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+
+
+
+}
+
+form {
+    background-color: transparent;
+    display: flex;
+    flex-direction: column;
+    flex-wrap: wrap;
+    width: 570px;
+    height: 450px;
+    justify-content: flex-start;
+    backdrop-filter: blur(10px);
+    padding-top: 70px;
+    padding-left: 80px;
+    padding-right: 80px;
+    border-radius: 10px;
+    align-self: center;
+    text-align: left;
+}
+
+.rec {
+    display: flex;
+    flex-wrap: wrap;
+    align-self: flex-end;
+
+
+
+
+}
+
+samp {
+    display: flex;
+    flex-wrap: wrap;
+    align-self: flex-end;
+}
+
+label {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: flex-start;
+    margin-bottom: 2px;
+
+
+
+}
+
+.momo {
+    display: flex;
+    flex-wrap: wrap;
+    flex-direction: row;
+    align-self: flex-end;
+    margin-top: 15px;
+    margin-bottom: 15px;
+
+}
+
+.manolo {
+    display: flex;
+    flex-wrap: wrap;
+    width: 100%;
+
+
+
+}
+
+input {
+    display: flex;
+    flex-wrap: wrap;
+    align-self: flex-start;
+    margin-bottom: 3px;
+
+
+
+}
+
+.manu {
+    display: flex;
+    color: red;
+    align-self: flex-start;
+    font-size: small;
+    margin: 2px;
+
+
+
+
+}
+
+
+
+
+button {
+    display: flex;
+    flex-wrap: wrap;
+    background-color: lightskyblue;
+    color: #fff;
+    align-self: center;
+    margin-top: 10px;
+    height: 20px;
+    width: 100px;
+    justify-content: center;
+
+
+}
+
+div {
+    display: flex;
+    flex-direction: column;
+    flex-wrap: wrap;
+    justify-content: flex-start;
+
+
+
+
+
+}
+
+
+
+
+
+/*css del ultimo*/
+
+
+
+.picado{
+    display: flex;
+    flex-wrap: wrap;
+    margin-top: 10px;
+
+
+}
+
+
+.genero{
+    display: flex;
+    flex-wrap: wrap;
+    flex-direction: row;
+    justify-content: space-evenly;
+}
+
+.rarito{
+     display: flex;
+    flex-wrap: wrap;
+    font-size: larger;
+    margin-top: 10px;
+
+
+}
+.opciones{
+
+  display: flex;
+    flex-wrap: wrap;
+    margin-top: 10px;
+    width: 135px;
+
+
+
+}
+.blanco{
+    display: flex;
+    flex-wrap: wrap;
+    margin-top: 10px;
+    width: 135px;
+
+
+
+}
+.fuck{
+    display: flex;
+    flex-wrap: wrap;
+    height: auto;
+
+
+}
+ 
+.pillo{
+
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: flex-start;
+    flex-direction: row;
+    margin-top: 10px;
+    margin-bottom: 15px;
+}
+.ace{
+     display: flex;
+    flex-wrap: wrap;
+    marargin left: 5px;
+
+}
+
+
+.ultimo{
+     display: flex;
+    flex-wrap: wrap;
+    flex-direction: row;
+
+
+}
+
+/* Estilos tablet 768px*/
+
+@media(max-width: 768px) {
+    .menu {
+        flex-direction: column;
+        background-color: transparent;
+
+
+    }
+
+    .menu a {
+        display: flex;
+        background-color: #444;
+        background-size: cover;
+
+
+    }
+
+    .cajaProductos 1 {
+        flex-direction: column;
+
+    }
+
+    .cajaProductos 2 {
+        flex-direction: column;
+        width: 30vw;
+    }
+}
+
+
+/* Estilos celular 420px*/
+
+@media(max-width: 420px) {
+    .cajaProductos {
+        flex-direction: column;
+
+    }
 }
